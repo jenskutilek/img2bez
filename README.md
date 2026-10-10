@@ -24,10 +24,11 @@ rationale and an interactive in-browser demo.
 
 ## Install
 
-Not yet published to crates.io. Install from GitHub for now:
+Not yet published to crates.io. Install from GitHub for now
+(requires Rust 1.88 or newer; run `rustup update` first):
 
 ```bash
-cargo install --git https://github.com/eliheuer/img2bez            # the CLI
+cargo install --git https://github.com/eliheuer/img2bez img2bez    # the CLI
 cargo add --git https://github.com/eliheuer/img2bez img2bez        # as a library
 ```
 
