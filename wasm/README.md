@@ -1,7 +1,7 @@
 # img2bez (WebAssembly)
 
 Trace bitmap glyph images into font-ready bezier outlines, entirely in the
-browser. WebAssembly bindings for [img2bez](https://github.com/eliheuer/img2bez).
+browser. WebAssembly bindings for [img2bez](https://github.com/fontgarden/img2bez).
 
 Give it the bytes of a PNG/JPEG/BMP glyph image; get back the outline as a
 structured JSON object, an SVG path, or UFO GLIF XML.

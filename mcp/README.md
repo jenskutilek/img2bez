@@ -1,7 +1,7 @@
 # img2bez-mcp
 
 An [MCP](https://modelcontextprotocol.io) server that exposes
-[img2bez](https://github.com/eliheuer/img2bez) glyph tracing as a tool an AI
+[img2bez](https://github.com/fontgarden/img2bez) glyph tracing as a tool an AI
 agent can call: point it at a bitmap glyph image and get back a font-ready
 bezier outline.
 

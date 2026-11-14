@@ -68,7 +68,7 @@ YELLOW = "#ffdd3b"
 WHITE_LINE = "#c9c9c9"
 BLACK = "#030303"
 
-REPO_URL = "github.com/eliheuer/img2bez"
+REPO_URL = "github.com/fontgarden/img2bez"
 REPO_DIR = Path(__file__).resolve().parent.parent
 VIRTUA_GROTESK_FONT = REPO_DIR / "eval-harness" / "assets" / "fonts" / "VirtuaGrotesk-wght.ttf"
 VIRTUA_GROTESK = str(VIRTUA_GROTESK_FONT)

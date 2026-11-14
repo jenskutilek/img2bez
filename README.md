@@ -1,6 +1,6 @@
 # img2bez
 
-[![CI](https://github.com/eliheuer/img2bez/actions/workflows/ci.yml/badge.svg)](https://github.com/eliheuer/img2bez/actions/workflows/ci.yml)
+[![CI](https://github.com/fontgarden/img2bez/actions/workflows/ci.yml/badge.svg)](https://github.com/fontgarden/img2bez/actions/workflows/ci.yml)
 [![Apache 2.0 or MIT license.](https://img.shields.io/badge/license-Apache--2.0_OR_MIT-blue.svg)](#license)
 [![Linebender Zulip chat.](https://img.shields.io/badge/Linebender-Zulip-blue?logo=Zulip)](https://xi.zulipchat.com)
 
@@ -20,7 +20,7 @@ Traces run in milliseconds on a CPU. Built on
 Read the [blog post](https://elih.net/blog/img2bez) for the design
 rationale and an interactive in-browser demo.
 
-![img2bez: a raster glyph image being traced into a bézier outline with smooth points, corner points, and handles.](https://raw.githubusercontent.com/eliheuer/img2bez/main/docs/images/share-card.png)
+![img2bez: a raster glyph image being traced into a bézier outline with smooth points, corner points, and handles.](https://raw.githubusercontent.com/fontgarden/img2bez/main/docs/images/share-card.png)
 
 ## Install
 
@@ -28,8 +28,8 @@ Not yet published to crates.io. Install from GitHub for now
 (requires Rust 1.88 or newer; run `rustup update` first):
 
 ```bash
-cargo install --git https://github.com/eliheuer/img2bez img2bez    # the CLI
-cargo add --git https://github.com/eliheuer/img2bez img2bez        # as a library
+cargo install --git https://github.com/fontgarden/img2bez img2bez    # the CLI
+cargo add --git https://github.com/fontgarden/img2bez img2bez        # as a library
 ```
 
 ## Quick start
@@ -135,7 +135,7 @@ placement, line/curve structure, H/V handles). Across basic Latin
 62/62 pass. Try your own images in the
 [demo](https://elih.net/blog/img2bez).
 
-![A structure-compare sheet: the source font's outline structure (left) next to img2bez's trace of a rendering of it (right) — identical point counts, smooth points, corners, and handles.](https://raw.githubusercontent.com/eliheuer/img2bez/main/docs/images/structure-compare-a.png)
+![A structure-compare sheet: the source font's outline structure (left) next to img2bez's trace of a rendering of it (right) — identical point counts, smooth points, corners, and handles.](https://raw.githubusercontent.com/fontgarden/img2bez/main/docs/images/structure-compare-a.png)
 
 *A `structure-compare` sheet: the source font's outlines (left), the
 trace of a 1024px rendering of them (right) — same 27 points, same
@@ -205,9 +205,9 @@ The tracer is developed against a measurable loop: render a reference
 font, trace it back, score the structural match. The harness and the
 `structure-compare` QA tool (side-by-side sheets like the one above,
 for any UFO) live in
-[eval-harness/](https://github.com/eliheuer/img2bez/tree/main/eval-harness)
+[eval-harness/](https://github.com/fontgarden/img2bez/tree/main/eval-harness)
 (repository only, not in the published crate). Known gaps:
-[docs/known-problems.md](https://github.com/eliheuer/img2bez/blob/main/docs/known-problems.md).
+[docs/known-problems.md](https://github.com/fontgarden/img2bez/blob/main/docs/known-problems.md).
 
 ## Minimum supported Rust version (MSRV)
 
